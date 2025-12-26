@@ -1,0 +1,400 @@
+Lote: 0
+Epoch [1/200], Loss: 0.4194
+Lote: 0
+Epoch [2/200], Loss: 0.2220
+Lote: 0
+Epoch [3/200], Loss: 0.1823
+Lote: 0
+Epoch [4/200], Loss: 0.1484
+Lote: 0
+Epoch [5/200], Loss: 0.1349
+Lote: 0
+Epoch [6/200], Loss: 0.1281
+Lote: 0
+Epoch [7/200], Loss: 0.1194
+Lote: 0
+Epoch [8/200], Loss: 0.1121
+Lote: 0
+Epoch [9/200], Loss: 0.1154
+Lote: 0
+Epoch [10/200], Loss: 0.1069
+Lote: 0
+Epoch [11/200], Loss: 0.1060
+Lote: 0
+Epoch [12/200], Loss: 0.1040
+Lote: 0
+Epoch [13/200], Loss: 0.1019
+Lote: 0
+Epoch [14/200], Loss: 0.1001
+Lote: 0
+Epoch [15/200], Loss: 0.0986
+Lote: 0
+Epoch [16/200], Loss: 0.0974
+Lote: 0
+Epoch [17/200], Loss: 0.0963
+Lote: 0
+Epoch [18/200], Loss: 0.0953
+Lote: 0
+Epoch [19/200], Loss: 0.0944
+Lote: 0
+Epoch [20/200], Loss: 0.0935
+Lote: 0
+Epoch [21/200], Loss: 0.0928
+Lote: 0
+Epoch [22/200], Loss: 0.0922
+Lote: 0
+Epoch [23/200], Loss: 0.0916
+Lote: 0
+Epoch [24/200], Loss: 0.0910
+Lote: 0
+Epoch [25/200], Loss: 0.0904
+Lote: 0
+Epoch [26/200], Loss: 0.0899
+Lote: 0
+Epoch [27/200], Loss: 0.0894
+Lote: 0
+Epoch [28/200], Loss: 0.0889
+Lote: 0
+Epoch [29/200], Loss: 0.0885
+Lote: 0
+Epoch [30/200], Loss: 0.0881
+Lote: 0
+Epoch [31/200], Loss: 0.0877
+Lote: 0
+Epoch [32/200], Loss: 0.0873
+Lote: 0
+Epoch [33/200], Loss: 0.0868
+Lote: 0
+Epoch [34/200], Loss: 0.0863
+Lote: 0
+Epoch [35/200], Loss: 0.0859
+Lote: 0
+Epoch [36/200], Loss: 0.0854
+Lote: 0
+Epoch [37/200], Loss: 0.0850
+Lote: 0
+Epoch [38/200], Loss: 0.0847
+Lote: 0
+Epoch [39/200], Loss: 0.0844
+Lote: 0
+Epoch [40/200], Loss: 0.0842
+Lote: 0
+Epoch [41/200], Loss: 0.0841
+Lote: 0
+Epoch [42/200], Loss: 0.0839
+Lote: 0
+Epoch [43/200], Loss: 0.0838
+Lote: 0
+Epoch [44/200], Loss: 0.0837
+Lote: 0
+Epoch [45/200], Loss: 0.0836
+Lote: 0
+Epoch [46/200], Loss: 0.0835
+Lote: 0
+Epoch [47/200], Loss: 0.0834
+Lote: 0
+Epoch [48/200], Loss: 0.0834
+Lote: 0
+Epoch [49/200], Loss: 0.0834
+Lote: 0
+Epoch [50/200], Loss: 0.0833
+Lote: 0
+Epoch [51/200], Loss: 0.0833
+Lote: 0
+Epoch [52/200], Loss: 0.0833
+Lote: 0
+Epoch [53/200], Loss: 0.0833
+Lote: 0
+Epoch [54/200], Loss: 0.0833
+Lote: 0
+Epoch [55/200], Loss: 0.0832
+Lote: 0
+Epoch [56/200], Loss: 0.0832
+Lote: 0
+Epoch [57/200], Loss: 0.0832
+Lote: 0
+Epoch [58/200], Loss: 0.0832
+Lote: 0
+Epoch [59/200], Loss: 0.0832
+Lote: 0
+Epoch [60/200], Loss: 0.0832
+Lote: 0
+Epoch [61/200], Loss: 0.0832
+Lote: 0
+Epoch [62/200], Loss: 0.0832
+Lote: 0
+Epoch [63/200], Loss: 0.0832
+Lote: 0
+Epoch [64/200], Loss: 0.0832
+Lote: 0
+Epoch [65/200], Loss: 0.0832
+Lote: 0
+Epoch [66/200], Loss: 0.0832
+Lote: 0
+Epoch [67/200], Loss: 0.0832
+Lote: 0
+Epoch [68/200], Loss: 0.0831
+Lote: 0
+Epoch [69/200], Loss: 0.0831
+Lote: 0
+Epoch [70/200], Loss: 0.0831
+Lote: 0
+Epoch [71/200], Loss: 0.0831
+Lote: 0
+Epoch [72/200], Loss: 0.0831
+Lote: 0
+Epoch [73/200], Loss: 0.0831
+Lote: 0
+Epoch [74/200], Loss: 0.0831
+Lote: 0
+Epoch [75/200], Loss: 0.0831
+Lote: 0
+Epoch [76/200], Loss: 0.0831
+Lote: 0
+Epoch [77/200], Loss: 0.0831
+Lote: 0
+Epoch [78/200], Loss: 0.0831
+Lote: 0
+Epoch [79/200], Loss: 0.0831
+Lote: 0
+Epoch [80/200], Loss: 0.0831
+Lote: 0
+Epoch [81/200], Loss: 0.0831
+Lote: 0
+Epoch [82/200], Loss: 0.0830
+Lote: 0
+Epoch [83/200], Loss: 0.0830
+Lote: 0
+Epoch [84/200], Loss: 0.0830
+Lote: 0
+Epoch [85/200], Loss: 0.0830
+Lote: 0
+Epoch [86/200], Loss: 0.0830
+Lote: 0
+Epoch [87/200], Loss: 0.0830
+Lote: 0
+Epoch [88/200], Loss: 0.0830
+Lote: 0
+Epoch [89/200], Loss: 0.0830
+Lote: 0
+Epoch [90/200], Loss: 0.0830
+Lote: 0
+Epoch [91/200], Loss: 0.0830
+Lote: 0
+Epoch [92/200], Loss: 0.0830
+Lote: 0
+Epoch [93/200], Loss: 0.0830
+Lote: 0
+Epoch [94/200], Loss: 0.0830
+Lote: 0
+Epoch [95/200], Loss: 0.0830
+Lote: 0
+Epoch [96/200], Loss: 0.0830
+Lote: 0
+Epoch [97/200], Loss: 0.0829
+Lote: 0
+Epoch [98/200], Loss: 0.0829
+Lote: 0
+Epoch [99/200], Loss: 0.0829
+Lote: 0
+Epoch [100/200], Loss: 0.0829
+Lote: 0
+Epoch [101/200], Loss: 0.0829
+Lote: 0
+Epoch [102/200], Loss: 0.0829
+Lote: 0
+Epoch [103/200], Loss: 0.0829
+Lote: 0
+Epoch [104/200], Loss: 0.0829
+Lote: 0
+Epoch [105/200], Loss: 0.0829
+Lote: 0
+Epoch [106/200], Loss: 0.0829
+Lote: 0
+Epoch [107/200], Loss: 0.0829
+Lote: 0
+Epoch [108/200], Loss: 0.0829
+Lote: 0
+Epoch [109/200], Loss: 0.0829
+Lote: 0
+Epoch [110/200], Loss: 0.0828
+Lote: 0
+Epoch [111/200], Loss: 0.0828
+Lote: 0
+Epoch [112/200], Loss: 0.0828
+Lote: 0
+Epoch [113/200], Loss: 0.0828
+Lote: 0
+Epoch [114/200], Loss: 0.0828
+Lote: 0
+Epoch [115/200], Loss: 0.0828
+Lote: 0
+Epoch [116/200], Loss: 0.0828
+Lote: 0
+Epoch [117/200], Loss: 0.0828
+Lote: 0
+Epoch [118/200], Loss: 0.0828
+Lote: 0
+Epoch [119/200], Loss: 0.0828
+Lote: 0
+Epoch [120/200], Loss: 0.0828
+Lote: 0
+Epoch [121/200], Loss: 0.0827
+Lote: 0
+Epoch [122/200], Loss: 0.0827
+Lote: 0
+Epoch [123/200], Loss: 0.0827
+Lote: 0
+Epoch [124/200], Loss: 0.0827
+Lote: 0
+Epoch [125/200], Loss: 0.0827
+Lote: 0
+Epoch [126/200], Loss: 0.0827
+Lote: 0
+Epoch [127/200], Loss: 0.0827
+Lote: 0
+Epoch [128/200], Loss: 0.0827
+Lote: 0
+Epoch [129/200], Loss: 0.0827
+Lote: 0
+Epoch [130/200], Loss: 0.0827
+Lote: 0
+Epoch [131/200], Loss: 0.0827
+Lote: 0
+Epoch [132/200], Loss: 0.0826
+Lote: 0
+Epoch [133/200], Loss: 0.0826
+Lote: 0
+Epoch [134/200], Loss: 0.0826
+Lote: 0
+Epoch [135/200], Loss: 0.0826
+Lote: 0
+Epoch [136/200], Loss: 0.0826
+Lote: 0
+Epoch [137/200], Loss: 0.0826
+Lote: 0
+Epoch [138/200], Loss: 0.0826
+Lote: 0
+Epoch [139/200], Loss: 0.0826
+Lote: 0
+Epoch [140/200], Loss: 0.0826
+Lote: 0
+Epoch [141/200], Loss: 0.0826
+Lote: 0
+Epoch [142/200], Loss: 0.0825
+Lote: 0
+Epoch [143/200], Loss: 0.0825
+Lote: 0
+Epoch [144/200], Loss: 0.0825
+Lote: 0
+Epoch [145/200], Loss: 0.0825
+Lote: 0
+Epoch [146/200], Loss: 0.0825
+Lote: 0
+Epoch [147/200], Loss: 0.0825
+Lote: 0
+Epoch [148/200], Loss: 0.0825
+Lote: 0
+Epoch [149/200], Loss: 0.0825
+Lote: 0
+Epoch [150/200], Loss: 0.0825
+Lote: 0
+Epoch [151/200], Loss: 0.0824
+Lote: 0
+Epoch [152/200], Loss: 0.0824
+Lote: 0
+Epoch [153/200], Loss: 0.0824
+Lote: 0
+Epoch [154/200], Loss: 0.0824
+Lote: 0
+Epoch [155/200], Loss: 0.0823
+Lote: 0
+Epoch [156/200], Loss: 0.0820
+Lote: 0
+Epoch [157/200], Loss: 0.0818
+Lote: 0
+Epoch [158/200], Loss: 0.0817
+Lote: 0
+Epoch [159/200], Loss: 0.0816
+Lote: 0
+Epoch [160/200], Loss: 0.0815
+Lote: 0
+Epoch [161/200], Loss: 0.0814
+Lote: 0
+Epoch [162/200], Loss: 0.0813
+Lote: 0
+Epoch [163/200], Loss: 0.0811
+Lote: 0
+Epoch [164/200], Loss: 0.0810
+Lote: 0
+Epoch [165/200], Loss: 0.0807
+Lote: 0
+Epoch [166/200], Loss: 0.0804
+Lote: 0
+Epoch [167/200], Loss: 0.0798
+Lote: 0
+Epoch [168/200], Loss: 0.0794
+Lote: 0
+Epoch [169/200], Loss: 0.0791
+Lote: 0
+Epoch [170/200], Loss: 0.0787
+Lote: 0
+Epoch [171/200], Loss: 0.0783
+Lote: 0
+Epoch [172/200], Loss: 0.0778
+Lote: 0
+Epoch [173/200], Loss: 0.0778
+Lote: 0
+Epoch [174/200], Loss: 0.0765
+Lote: 0
+Epoch [175/200], Loss: 0.0749
+Lote: 0
+Epoch [176/200], Loss: 0.0741
+Lote: 0
+Epoch [177/200], Loss: 0.0735
+Lote: 0
+Epoch [178/200], Loss: 0.0718
+Lote: 0
+Epoch [179/200], Loss: 0.0703
+Lote: 0
+Epoch [180/200], Loss: 0.0662
+Lote: 0
+Epoch [181/200], Loss: 0.0622
+Lote: 0
+Epoch [182/200], Loss: 0.0511
+Lote: 0
+Epoch [183/200], Loss: 0.0494
+Lote: 0
+Epoch [184/200], Loss: 0.0435
+Lote: 0
+Epoch [185/200], Loss: 0.0422
+Lote: 0
+Epoch [186/200], Loss: 0.0447
+Lote: 0
+Epoch [187/200], Loss: 0.0367
+Lote: 0
+Epoch [188/200], Loss: 0.0344
+Lote: 0
+Epoch [189/200], Loss: 0.0317
+Lote: 0
+Epoch [190/200], Loss: 0.0398
+Lote: 0
+Epoch [191/200], Loss: 0.0358
+Lote: 0
+Epoch [192/200], Loss: 0.0335
+Lote: 0
+Epoch [193/200], Loss: 0.0308
+Lote: 0
+Epoch [194/200], Loss: 0.0306
+Lote: 0
+Epoch [195/200], Loss: 0.0292
+Lote: 0
+Epoch [196/200], Loss: 0.0273
+Lote: 0
+Epoch [197/200], Loss: 0.0261
+Lote: 0
+Epoch [198/200], Loss: 0.0246
+Lote: 0
+Epoch [199/200], Loss: 0.0238
+Lote: 0
+Epoch [200/200], Loss: 0.0229
